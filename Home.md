@@ -13,5 +13,8 @@ The Reference Curriculum follows some design ideas:
 - [[innovation]]
 - [[generation]]
 
+A presentation about the design principles and the approach is here: 
+[presentation.pdf](https://github.com/user-attachments/files/20673622/presentation.pdf)
+
 
 
