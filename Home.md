@@ -14,7 +14,7 @@ The Reference Curriculum follows some design ideas:
 - [[generation]]
 
 A presentation about the design principles and the approach is here: 
-[presentation.pdf](https://github.com/user-attachments/files/20673622/presentation.pdf)
+[presentation.pdf](https://github.com/user-attachments/files/20673622/presentation.pdf), the sources for the presentation are [here](https://github.com/the-teachingRSE-project/RSE-Masters/tree/tschira-funding/presentation)
 
 
 
