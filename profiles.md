@@ -4,3 +4,8 @@ In theory, a single unified RSE-curriculum might be optimal in terms of symbolis
 - universities offer different existing modules: easier adaptability
 - the curriculum can be adapted to other educational systems
 - the curriculum can be adapted to other institutions such as universities of applied sciences
+
+The different profiles map to the Typ 1-3 of [Empfehlungen für Bachelor- und Masterprogramme im Studienfach Informatik an Hochschulen](https://dl.gi.de/items/0986c100-a3b9-47c8-8173-54c16d16c24e). 
+
+- Type 1: CS department responsible maps to CS-Profile with CS BA requirements
+- Type 3: CS with equal weight domain science maps to Science Profile. 
