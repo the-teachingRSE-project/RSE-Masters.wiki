@@ -8,9 +8,9 @@ The German Computer Science Society, the deRSE-community and University of Potsd
 
 The Reference Curriculum follows some design ideas:
 
-- [profiles]
-- recomposition
-- innovation
+- [[recomposition]]
+- [[profiles]]
+- [[innovation]]
 
 
 
