@@ -11,6 +11,7 @@ The Reference Curriculum follows some design ideas:
 - [[recomposition]]
 - [[profiles]]
 - [[innovation]]
+- [[generation]]
 
 
 
