@@ -9,3 +9,5 @@ The different profiles map to the Typ 1-3 of [Empfehlungen für Bachelor- und Ma
 
 - Type 1: CS department responsible maps to CS-Profile with CS BA requirements
 - Type 3: CS with equal weight domain science maps to Science Profile. 
+
+Until a functioning solver is built, the profiles are maintained [here](https://github.com/the-teachingRSE-project/RSE-Masters/tree/tschira-funding/generation/profiles)
